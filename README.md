@@ -1,13 +1,6 @@
 
 ## 1. Project Overview & Problem Statement
-
-Digital vending machines are canonical examples of synchronous sequential systems combining combinational datapath circuits with a state-driven control unit. This project models a complete 4-product, multi-denomination vending machine strictly in hardware description language (Verilog HDL), ensuring:
-
-- All monetary values use 5-bit unsigned integer binary (`$0` to `$31`, no floating-point numbers).
-- All transaction logic (price lookup, coin accumulation, overflow protection, comparator authorization, change subtraction, refunds, and FSM sequencing) executes inside Verilog modules.
-- The Python Tkinter interface acts strictly as a virtual control panel and display monitor communicating over a CLI simulation bridge (`vvp`).
-
----
+This project models a complete 4-product, multi-denomination vending machine strictly in hardware description language (Verilog HDL).
 
 ## 2. System Architecture & Block Diagram
 
