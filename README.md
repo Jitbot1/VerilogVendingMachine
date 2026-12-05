@@ -196,33 +196,3 @@ All 10 test scenarios executed and passed (`0` compiler warnings, `10 PASSED, 0 
 8. **PASS** — Synchronous reset during active transaction
 9. **PASS** — Consecutive transactions (`tx_count` increments `1 -> 2`)
 10. **PASS** — Maximum balance (`$31`), overflow guard (`+$1` blocked), and invalid coin (`$2` rejected)
-
----
-
-## 8. GTKWave Waveform Analysis
-
-After running `vvp simulation/vending_machine_tb.vvp`, open the generated VCD waveform (`simulation/waveforms/vending_machine.vcd`):
-
-```bash
-gtkwave simulation/waveforms/vending_machine.vcd
-```
-
-Key waveform behaviors to inspect:
-- **Exact & Excess Purchases:** Observe `state[2:0]` stepping `000 (IDLE) -> 001 (SELECT) -> 010 (PAYMENT) -> 011 (VERIFY) -> 100 (DISPENSE) -> 101 (CHANGE) -> 111 (COMPLETE) -> 000 (IDLE)`, `dispense` pulsing for 1 cycle, and `change_out` latching `balance - price` before `balance` clears.
-- **Insufficient Funds:** Observe `VERIFY (011)` returning to `PAYMENT (010)` with `insufficient_err = 1` and `dispense = 0`.
-- **Overflow Protection:** In Scenario 10, observe `balance = 31`, `overflow_err = 1` when `$1` is inserted, and `balance` remaining `31` without wrapping to `0`.
-
----
-
-## 9. Python Tkinter GUI Instructions
-
-Ensure `iverilog`, `vvp`, and `python3-tk` are installed, then run from inside `verilog-vending-machine/`:
-
-```bash
-python3 python/vending_gui.py
-```
-
-How it works:
-- Clicking **Select Product**, **Insert Coin**, **Purchase (BUY)**, **Cancel & Refund**, or **Hardware Reset** records a clock-cycle stimulus vector in `python/simulator_interface.py`.
-- `simulator_interface.py` executes `vvp simulation/vending_cli.vvp +STIM_FILE=<vectors>` and parses the hardware stdout trace.
-- The GUI renders the current FSM state, balance, 7-segment display bits (`seg_tens` / `seg_ones`), change/refund registers, transaction count, and cycle-by-cycle Verilog trace.
