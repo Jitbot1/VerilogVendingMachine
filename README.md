@@ -1,8 +1,3 @@
-# Verilog Digital Vending Machine Simulator
-
-A 100% software-based, college-level sophomore Electrical Engineering Digital Logic Design project implementing an 8-state Finite State Machine (FSM) Digital Vending Machine in synthesizable Verilog HDL, verified with Icarus Verilog (`iverilog` / `vvp`), inspected via GTKWave, and operated through a Python Tkinter GUI that delegates all hardware decisions to the Verilog simulation.
-
----
 
 ## 1. Project Overview & Problem Statement
 
