@@ -182,17 +182,3 @@ iverilog -Wall -g2005 -o simulation/vending_machine_tb.vvp \
 # 2. Execute the simulation and generate the VCD waveform
 vvp simulation/vending_machine_tb.vvp
 ```
-
-### Verified Testbench Results
-All 10 test scenarios executed and passed (`0` compiler warnings, `10 PASSED, 0 FAILED`):
-
-1. **PASS** — Successful purchase with exact payment (Chips `$2`)
-2. **PASS** — Successful purchase with excess payment (Cookies `$4`, paid `$10`, change `$6`)
-3. **PASS** — Insufficient payment rejection (`$1 < $3`) and recovery (`+$5`, change `$3`)
-4. **PASS** — Multiple coin insertions (`$1 + $5 + $10 = $16`) & 7-segment BCD check
-5. **PASS** — Cancellation before payment (`refund_out = $0`, `tx_cancelled = 1`)
-6. **PASS** — Cancellation after partial payment (`$2` refunded, balance cleared)
-7. **PASS** — Product selection changes mid-transaction (`Cookies $4` -> `Candy $1`)
-8. **PASS** — Synchronous reset during active transaction
-9. **PASS** — Consecutive transactions (`tx_count` increments `1 -> 2`)
-10. **PASS** — Maximum balance (`$31`), overflow guard (`+$1` blocked), and invalid coin (`$2` rejected)
