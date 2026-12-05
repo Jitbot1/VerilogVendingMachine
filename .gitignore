@@ -1,0 +1,10 @@
+# Compiled simulation binaries
+simulation/*.vvp
+*.vvp
+
+# Temporary stimulus files
+*.stim
+
+# Python cache
+__pycache__/
+*.py[cod]
