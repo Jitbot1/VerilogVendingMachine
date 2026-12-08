@@ -1,11 +1,3 @@
-// Module: price_comparator.v
-// Description:
-//   Combinational unsigned magnitude comparator comparing the accumulated
-//   balance against the selected product price.
-//
-// Digital Logic Concepts:
-//   - Combinational logic (always @(*))
-//   - Unsigned binary magnitude comparator (>= and <)
 
 `timescale 1ns / 1ps
 

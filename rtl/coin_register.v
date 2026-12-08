@@ -1,14 +1,4 @@
-// Module: coin_register.v
-// Description:
-//   Sequential balance accumulator register with synchronous reset, clear,
-//   valid coin checking ($1, $5, $10), and arithmetic overflow protection.
-//   Uses a 6-bit intermediate adder so sums exceeding MAX_BALANCE ($31) are
-//   rejected without 5-bit wrap-around.
-// Digital Logic Concepts:
-//   - Sequential logic & D flip-flops (always @(posedge clk))
-//   - Binary addition (6-bit unsigned adder)
-//   - Carry-out / overflow detection
-//   - Synchronous reset and synchronous clear
+
 
 `timescale 1ns / 1ps
 

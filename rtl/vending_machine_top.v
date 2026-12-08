@@ -1,16 +1,4 @@
-// Module: vending_machine_top.v
-// Description:
-//   Top-level structural integration of the Digital Vending Machine Simulator.
-//   Connects the datapath modules (product_selector, coin_register,
-//   price_comparator, change_calculator, seven_segment_decoder) with the
-//   8-state control unit (vending_fsm), plus registered product selection,
-//   refund output register, and transaction counter.
-//
-// Digital Logic Concepts:
-//   - Modular structural Verilog hierarchy
-//   - Datapath + Control Unit integration
-//   - Binary counter (tx_count)
-//   - Binary-to-BCD splitting for dual 7-segment display drivers
+
 
 `timescale 1ns / 1ps
 

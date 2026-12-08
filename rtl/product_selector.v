@@ -1,12 +1,4 @@
-// Module: product_selector.v
-// Description:
-//   Combinational 4-to-1 multiplexer mapping a 2-bit binary product selection
-//   to its corresponding integer price in 5-bit unsigned binary ($1 to $4).
-//
-// Digital Logic Concepts:
-//   - Combinational logic (always @(*))
-//   - 4-to-1 Multiplexer (MUX)
-//   - Binary encoding
+
 
 `timescale 1ns / 1ps
 

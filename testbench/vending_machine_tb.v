@@ -1,8 +1,3 @@
-// Testbench: vending_machine_tb.v
-// Description:
-//   Comprehensive self-checking Verilog testbench for vending_machine_top.
-//   Verifies all 10 required operational and corner-case scenarios, prints
-//   PASS/FAIL per scenario, and dumps a VCD waveform for GTKWave analysis.
 
 `timescale 1ns / 1ps
 

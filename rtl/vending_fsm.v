@@ -1,24 +1,4 @@
-// Module: vending_fsm.v
-// Description:
-//   8-state synchronous Finite State Machine (FSM) controlling the digital
-//   vending machine datapath. Implements explicit state encoding, synchronous
-//   state transitions, combinational next-state logic, and datapath control
-//   outputs.
-//
-// States:
-//   IDLE     (3'b000) - Waiting for transaction start
-//   SELECT   (3'b001) - Product selection / adjustment
-//   PAYMENT  (3'b010) - Accepting virtual coins
-//   VERIFY   (3'b011) - Checking comparator (sufficient vs insufficient)
-//   DISPENSE (3'b100) - Authorizing product dispense and change capture
-//   CHANGE   (3'b101) - Clearing balance after change calculation
-//   REFUND   (3'b110) - Latching refund amount and clearing balance
-//   COMPLETE (3'b111) - Signaling transaction completion, then returning IDLE
-//
-// Digital Logic Concepts:
-//   - Finite State Machine (FSM) with 3-bit state flip-flops
-//   - Combinational next-state and output decoding
-//   - Synchronous active-high reset
+
 
 `timescale 1ns / 1ps
 

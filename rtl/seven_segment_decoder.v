@@ -1,20 +1,4 @@
-// Module: seven_segment_decoder.v
-// Description:
-//   Combinational decoder converting a 4-bit binary digit (0-9, A-F) into an
-//   active-high 7-segment display pattern.
-//   Segment bit order: seg[6:0] = {a, b, c, d, e, f, g}
-//
-//         aaa
-//        f   b
-//        f   b
-//         ggg
-//        e   c
-//        e   c
-//         ddd
-//
-// Digital Logic Concepts:
-//   - Combinational lookup table / truth table
-//   - Binary-to-seven-segment decoding
+
 
 `timescale 1ns / 1ps
 

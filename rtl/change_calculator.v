@@ -1,13 +1,3 @@
-// Module: change_calculator.v
-// Description:
-//   Gated binary subtractor that calculates (balance - price) only when
-//   calc_enable is asserted by the FSM after purchase authorization.
-//   Stores the computed change in a register for stable readout.
-//
-// Digital Logic Concepts:
-//   - Binary subtraction (unsigned difference)
-//   - Gated datapath execution controlled by FSM
-//   - Sequential output register with synchronous reset
 
 `timescale 1ns / 1ps
 

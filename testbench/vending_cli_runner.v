@@ -1,12 +1,4 @@
-// Testbench Driver: vending_cli_runner.v
-// Description:
-//   Lightweight Verilog simulation bridge used by the Python GUI interface.
-//   Reads clock-cycle stimulus vectors from a text file (+STIM_FILE=<path>),
-//   drives vending_machine_top synchronously on each clock edge, and prints
-//   the resulting hardware signals on every cycle for Python to parse.
-//
-// Stimulus line format (7 integers per clock cycle):
-//   <rst> <select_btn> <product_sel> <coin_insert> <coin_value> <buy_btn> <cancel_btn>
+
 
 `timescale 1ns / 1ps
 
