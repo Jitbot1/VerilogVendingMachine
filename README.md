@@ -170,7 +170,7 @@ iverilog -Wall -g2005 -o simulation/vending_machine_tb.vvp \
 # 2. Execute the simulation and generate the VCD waveform
 vvp simulation/vending_machine_tb.vvp
 ```
-Run the Python Simulation
+Run the Python Simulation (Be sure to have python installed)
 ```bash
 python3 python/vending_gui.py 
 vvp simulation/vending_machine_tb.vvp 
